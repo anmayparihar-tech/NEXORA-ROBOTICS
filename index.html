@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050509">
+<title>NEXORA ROBOTICS — Engineering the Future</title>
+<style>
+:root{--bg:#050509;--panel:#0d0d15;--ink:#f4f3fa;--muted:#a4a1b2;--purple:#a855f7;--line:rgba(255,255,255,.11)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 75% 18%,rgba(139,52,235,.13),transparent 35%),radial-gradient(ellipse at 12% 70%,rgba(79,70,229,.08),transparent 32%);z-index:-1}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;max-width:1160px;padding:0 26px;margin:auto;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:11px;font-size:14px;letter-spacing:.2em;font-weight:800}.mini{width:30px;height:30px;border:1px solid #9b65ed;border-radius:9px;display:grid;place-items:center;color:#c99aff;font-weight:900;box-shadow:0 0 18px #8b36d655}
+.navlinks{display:flex;gap:25px}.navlinks a{color:#c5c1d0;text-decoration:none;font-size:12px;letter-spacing:.12em}.navlinks a:hover{color:white}
+.wrap{max-width:1160px;margin:auto;padding:0 26px}.hero{min-height:680px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:32px;padding-top:55px;padding-bottom:70px}
+.eyebrow{font-size:11px;letter-spacing:.32em;color:#c18bff;font-weight:700}.hero h1{font-size:clamp(43px,7vw,82px);line-height:.98;letter-spacing:-.065em;margin:23px 0 18px;font-weight:850}.hero h1 span{display:block;background:linear-gradient(100deg,#fff 10%,#c9c4d5 48%,#b36cff 95%);background-clip:text;-webkit-background-clip:text;color:transparent}
+.sub{font-size:clamp(15px,1.6vw,18px);line-height:1.75;color:var(--muted);max-width:520px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{padding:14px 19px;border-radius:8px;text-decoration:none;font-size:12px;letter-spacing:.1em;font-weight:750}.primary{background:linear-gradient(110deg,#8b36dc,#6334bd);color:white;box-shadow:0 8px 30px #8b36dc35}.secondary{border:1px solid var(--line);color:#eee}
+.visual{position:relative;min-height:460px;display:grid;place-items:center;isolation:isolate}.halo{position:absolute;width:min(85%,410px);aspect-ratio:1;border-radius:50%;border:1px solid #a855f744;box-shadow:0 0 80px #8b36dc20,inset 0 0 65px #8b36dc12}.halo:before,.halo:after{content:"";position:absolute;inset:9%;border:1px solid #d7c0ff28;border-radius:50%;transform:rotateX(68deg) rotateZ(-20deg)}.halo:after{inset:18%;transform:rotateX(68deg) rotateZ(48deg)}
+.emblem{position:relative;width:min(72%,330px);aspect-ratio:1;filter:drop-shadow(0 0 22px #a855f766)}.emblem svg{width:100%;height:100%;overflow:visible}.visual-caption{position:absolute;bottom:13px;left:50%;transform:translateX(-50%);white-space:nowrap;color:#8d899c;font-size:9px;letter-spacing:.32em}
+.section{padding:92px 0;border-top:1px solid var(--line)}.section-label{font-size:10px;letter-spacing:.3em;color:#bd83ff;font-weight:800}.section h2{font-size:clamp(29px,4vw,46px);letter-spacing:-.04em;margin:15px 0 16px}.section p{color:var(--muted);line-height:1.8;max-width:760px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:34px}.card{padding:25px;border:1px solid var(--line);background:linear-gradient(145deg,#11111a,#09090e);border-radius:13px;min-height:180px}.card .num{font-size:11px;color:#bd83ff;letter-spacing:.2em}.card h3{font-size:17px;margin:22px 0 9px}.card p{font-size:13px;margin:0;line-height:1.7}
+.statement{margin-top:30px;padding:28px;border-left:2px solid #a855f7;background:linear-gradient(90deg,#a855f712,transparent);font-size:clamp(18px,2.4vw,25px);line-height:1.5;letter-spacing:-.02em}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#777486;font-size:11px;letter-spacing:.1em}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){nav{height:66px;padding:0 18px}.navlinks{gap:13px}.navlinks a{font-size:9px}.brand{font-size:11px;letter-spacing:.13em}.wrap{padding:0 20px}.hero{grid-template-columns:1fr;gap:0;padding-top:76px;min-height:auto}.hero-copy{position:relative;z-index:1}.visual{min-height:350px;margin-top:-5px}.cards{grid-template-columns:1fr}.section{padding:68px 0}.visual-caption{bottom:3px}}
+@media(max-width:390px){.navlinks a:nth-child(2){display:none}.hero h1{font-size:43px}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="brand"><span class="mini">N</span> NEXORA ROBOTICS</div>
+  <div class="navlinks"><a href="#vision">VISION</a><a href="#mission">MISSION</a><a href="#future">FUTURE</a></div>
+</nav>
+<main>
+<section class="hero wrap">
+  <div class="hero-copy">
+    <div class="eyebrow">A NEW ERA OF INTELLIGENT MACHINES</div>
+    <h1>INTRODUCING <span>NEXORA<br>ROBOTICS.</span></h1>
+    <p class="sub">Building intelligent machines. Creating meaningful change. We believe the future of technology should be useful, accessible, and designed around people.</p>
+    <div class="actions"><a class="btn primary" href="#vision">DISCOVER OUR VISION</a><a class="btn secondary" href="#mission">OUR MISSION</a></div>
+  </div>
+  <div class="visual" aria-label="Abstract silver and electric-purple NEXORA emblem">
+    <div class="halo"></div>
+    <div class="emblem">
+      <svg viewBox="0 0 400 400" role="img" aria-label="NEXORA abstract metallic emblem">
+        <defs>
+          <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".25" stop-color="#858392"/><stop offset=".48" stop-color="#f5f1ff"/><stop offset=".7" stop-color="#777584"/><stop offset="1" stop-color="#e8e5f1"/></linearGradient>
+          <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3c5ff"/><stop offset=".45" stop-color="#a855f7"/><stop offset="1" stop-color="#4d1b9a"/></linearGradient>
+        </defs>
+        <path d="M200 28 350 114 350 286 200 372 50 286 50 114Z" fill="none" stroke="url(#metal)" stroke-width="8" opacity=".85"/>
+        <path d="M103 265V135l194 130V135" fill="none" stroke="url(#metal)" stroke-width="27" stroke-linecap="square" stroke-linejoin="miter"/>
+        <path d="M103 135 297 265" fill="none" stroke="url(#violet)" stroke-width="17" stroke-linecap="square"/>
+        <path d="M200 65 315 131V269L200 335 85 269V131Z" fill="none" stroke="url(#violet)" stroke-width="3" opacity=".7"/>
+        <circle cx="200" cy="200" r="9" fill="#fff"/><circle cx="200" cy="200" r="20" fill="none" stroke="#b66cff" stroke-width="2" opacity=".8"/>
+      </svg>
+    </div>
+    <div class="visual-caption">ENGINEERING THE FUTURE</div>
+  </div>
+</section>
+<section class="section" id="vision"><div class="wrap">
+  <div class="section-label">01 / OUR VISION</div><h2>Engineering the future.</h2>
+  <p>NEXORA is built on a simple belief: technology should move life forward. We imagine a future where intelligent machines help people, simplify everyday tasks, and open new possibilities.</p>
+  <div class="statement">“NEXORA — ENGINEERING THE FUTURE.”</div>
+</div></section>
+<section class="section" id="mission"><div class="wrap">
+  <div class="section-label">02 / OUR MISSION</div><h2>Purpose behind every innovation.</h2>
+  <p>To design and develop intelligent, affordable and useful robots that solve real-world problems and make everyday life easier.</p>
+  <div class="cards">
+    <article class="card"><div class="num">01 / INTELLIGENCE</div><h3>Designed to think</h3><p>Exploring practical ways to make machines more helpful and responsive.</p></article>
+    <article class="card"><div class="num">02 / ACCESSIBILITY</div><h3>Technology for more people</h3><p>Making useful innovation approachable, meaningful, and affordable.</p></article>
+    <article class="card"><div class="num">03 / IMPACT</div><h3>Built for real life</h3><p>Focusing on ideas that solve everyday problems and create value.</p></article>
+  </div>
+</div></section>
+<section class="section" id="future"><div class="wrap">
+  <div class="section-label">03 / WHAT COMES NEXT</div><h2>The future is something we build.</h2>
+  <p>From ambitious ideas to useful prototypes, NEXORA is at the beginning of its journey. Every great innovation starts with curiosity, persistence, and the courage to build.</p>
+  <div class="statement">BUILDING INTELLIGENT MACHINES.<br>CREATING MEANINGFUL CHANGE.</div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 NEXORA ROBOTICS</span><span>ENGINEERING THE FUTURE</span></div></footer>
+</body>
+</html>
